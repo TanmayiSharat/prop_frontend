@@ -11,7 +11,7 @@ import {
   ExpenseCreate 
 } from './types';
 
-const API_BASE_URL = (import.meta as any).env.VITE_API_BASE_URL || '';
+const API_BASE_URL = 'https://prop-mgmt-backend-1028673672520.us-central1.run.app';
 
 async function handleResponse<T>(response: Response): Promise<T> {
   if (!response.ok) {
