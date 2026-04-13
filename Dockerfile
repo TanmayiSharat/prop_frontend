@@ -28,7 +28,7 @@ COPY --from=build /app/dist ./dist
 
 # The container must listen on the PORT environment variable for Cloud Run
 # Default to 3000 if PORT is not set
-ENV PORT=3000
+ENV PORT=8080
 
 # Start the server
 CMD serve -s dist -l $PORT
